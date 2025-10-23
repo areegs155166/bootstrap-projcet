@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Web Course Institute</title>
+
+  <!-- ✅ ربط Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+      color: #333;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      padding: 20px;
+    }
+
+    header {
+      background: linear-gradient(to right, #1e3c72, #2a5298);
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+      border-radius: 10px;
+    }
+
+    header img {
+      height: 100px;
+      width: 100px;
+    }
+
+    h2 {
+      color: #1e3c72;
+      border-bottom: 2px solid #2a5298;
+      padding-bottom: 10px;
+      margin-top: 30px;
+    }
+
+    footer {
+      background: linear-gradient(to right, #1e3c72, #2a5298);
+      color: white;
+      text-align: center;
+      padding: 25px;
+      margin-top: 40px;
+      border-radius: 10px;
+    }
+
+    .message-box {
+      background-color: #e8f0fe;
+      padding: 15px;
+      border-radius: 5px;
+      margin-top: 10px;
+      text-align: center;
+      border: 1px dashed #2a5298;
+    }
+
+    .course-history {
+      background-color: #f0f5ff;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+      border: 2px dashed #2a5298;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container bg-white rounded-4 shadow-lg p-4">
+    <!-- 🔷 Header -->
+    <header class="mb-4">
+      <img src="logo html.jpeg" alt="HTML Logo" class="mb-3">
+      <h1 class="fw-bold">Web Course Institute</h1>
+      <p class="mb-0">Where we offer a variety of specialized courses</p>
+    </header>
+
+    <!-- 🔹 Welcome section -->
+    <section class="alert alert-primary bg-opacity-10 border-0 p-4">
+      <p class="fs-5">Welcome to the Web Course Institute, where we offer a variety of specialized courses.</p>
+    </section>
+
+    <!-- 🔹 Courses Table -->
+    <h2 class="fw-bold">Available Courses:</h2>
+
+    <div class="table-responsive">
+      <table class="table table-hover align-middle">
+        <thead class="table-primary">
+          <tr>
+            <th>Sequence</th>
+            <th>Course Name</th>
+            <th>The Doctor</th>
+            <th>The Platform</th>
+            <th>Time</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>Web Development</td>
+            <td>Mr. Mohammed</td>
+            <td>
+              <a href="https://web.telegram.org/a/" target="_blank">
+                <img src="logo telegram.jpeg" height="30" width="30" alt="Telegram">
+              </a>
+            </td>
+            <td><sub>am 10:00</sub></td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>Data Analysis</td>
+            <td>Ms. Areeg</td>
+            <td>
+              <a href="https://zoom.us/signin#/login" target="_blank">
+                <img src="logo zoom.jpeg" height="30" width="30" alt="Zoom">
+              </a>
+            </td>
+            <td><sup>pm 9:00</sup></td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>Information Security</td>
+            <td>Mr. Salah</td>
+            <td>
+              <a href="https://meet.google.com/landing?pli=1" target="_blank">
+                <img src="logo google meet.png" height="30" width="30" alt="Google Meet">
+              </a>
+            </td>
+            <td><sup>pm 11:00</sup></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- 🔹 Inquiry Form -->
+    <h2 class="fw-bold">Course Inquiry</h2>
+
+    <form class="bg-light p-4 rounded-3 shadow-sm">
+      <div class="row g-3">
+        <div class="col-md-6">
+          <label for="studentName" class="form-label fw-semibold">Student Name</label>
+          <input type="text" id="studentName" class="form-control" placeholder="Enter your name">
+        </div>
+        <div class="col-md-6">
+          <label for="email" class="form-label fw-semibold">Email</label>
+          <input type="email" id="email" class="form-control" placeholder="example@mail.com">
+        </div>
+        <div class="col-md-6">
+          <label for="phone" class="form-label fw-semibold">Phone</label>
+          <input type="text" id="Studentphone" class="form-control" placeholder="+966...">
+        </div>
+        <div class="col-md-6">
+          <label for="dob" class="form-label fw-semibold">Date of Birth</label>
+          <input type="text" id="dob" class="form-control" value="02.11.2027">
+        </div>
+      </div>
+
+      <div class="row mt-3">
+        <div class="col-md-6">
+          <label class="fw-semibold d-block mb-2">Gender</label>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="gender" id="male">
+            <label class="form-check-label" for="male">Male</label>
+          </div>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="gender" id="female">
+            <label class="form-check-label" for="female">Female</label>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <label class="fw-semibold d-block mb-2">Academic Level</label>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="academic" id="bachelor">
+            <label class="form-check-label" for="bachelor">Bachelor</label>
+          </div>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="academic" id="master">
+            <label class="form-check-label" for="master">Master</label>
+          </div>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="academic" id="phd">
+            <label class="form-check-label" for="phd">PhD</label>
+          </div>
+        </div>
+      </div>
+
+      <div class="row mt-3">
+        <div class="col-md-6">
+          <label for="major" class="form-label fw-semibold">University Major</label>
+          <input type="text" id="major" class="form-control" placeholder="Your Major">
+        </div>
+        <div class="col-md-6">
+          <label for="faculty" class="form-label fw-semibold">Faculty</label>
+          <input type="text" id="faculty" class="form-control" placeholder="Your Faculty">
+        </div>
+      </div>
+
+      <div class="message-box mt-4">
+        <p class="mb-0">For inquiries, <a href="#" class="link-primary fw-semibold text-decoration-none">click here</a></p>
+      </div>
+    </form>
+
+    <!-- 🔹 Footer -->
+    <footer>
+      <p class="mb-0">© 2025 Web Course Institute. All rights reserved.</p>
+    </footer>
+
+    <!-- 🔹 Course History -->
+    <div class="course-history">
+      <h2>Web Course Institute</h2>
+      <p><strong>Course History</strong></p>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
